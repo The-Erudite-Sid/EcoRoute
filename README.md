@@ -18,3 +18,4 @@ https://www.appcreator24.com/app3948383-kfn4v0
 - OSRM Routing
 - Nominatim Geocoding
 - Ethora AI Integration
+- Median.co Converter
